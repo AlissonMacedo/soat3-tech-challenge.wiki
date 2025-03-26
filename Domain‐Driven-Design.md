@@ -17,3 +17,7 @@ Categorias representam as principais divisões de produtos oferecidos em um rest
 Algo fabricado, criado ou disponibilizado para ser vendido ao cliente, no contexto de fast-food os produtos podem ser hambúrgueres, batatas fritas, refrigerantes e etc.
 #### Pedido / Order
 É a solicitação que um cliente faz aos funcionários para receber um ou mais itens do menu, como comida ou bebida. Isso inclui a escolha dos itens, a quantidade desejada e, às vezes, especificações adicionais, como ingredientes extras ou personalizações.
+#### Status
+É o estado atual do pedido. O status de um pedido pode ser: Aguardando Pagamento, Pagamento Confirmado, Recebido, Em preparação, Pronto, Finalizado e Cancelado
+#### Pagamento / Payment
+O pagamento de um pedido é transação monetária em troca dos produtos do estabelecimento.
