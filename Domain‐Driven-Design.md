@@ -21,3 +21,7 @@ Algo fabricado, criado ou disponibilizado para ser vendido ao cliente, no contex
 É o estado atual do pedido. O status de um pedido pode ser: Aguardando Pagamento, Pagamento Confirmado, Recebido, Em preparação, Pronto, Finalizado e Cancelado
 #### Pagamento / Payment
 O pagamento de um pedido é transação monetária em troca dos produtos do estabelecimento.
+#### Número de Identificação / ID
+"ID" será usado para se referir a um identificador único atribuído a um objeto, registro ou elemento de dados. Por exemplo, em bancos de dados, cada registro pode ter um "ID" único que facilita a recuperação e organização dos dados.
+#### Documento de Identificação / CPF
+O CPF é uma sigla que representa o "Cadastro de Pessoas Físicas". No Brasil, o CPF é um número único e exclusivo atribuído a cada cidadão brasileiro, bem como a residentes estrangeiros que estejam legalmente no país. O CPF é emitido e administrado pela Receita Federal do Brasil.
