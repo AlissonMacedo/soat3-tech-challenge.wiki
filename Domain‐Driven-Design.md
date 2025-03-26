@@ -25,3 +25,7 @@ O pagamento de um pedido é transação monetária em troca dos produtos do esta
 "ID" será usado para se referir a um identificador único atribuído a um objeto, registro ou elemento de dados. Por exemplo, em bancos de dados, cada registro pode ter um "ID" único que facilita a recuperação e organização dos dados.
 #### Documento de Identificação / CPF
 O CPF é uma sigla que representa o "Cadastro de Pessoas Físicas". No Brasil, o CPF é um número único e exclusivo atribuído a cada cidadão brasileiro, bem como a residentes estrangeiros que estejam legalmente no país. O CPF é emitido e administrado pela Receita Federal do Brasil.
+#### Totem
+É o sistema de auto atendimento utilizado pelos clientes para realizar pedidos
+#### Painel
+Tela para exibição do status dos pedidos que estão em preparo e prontos para retirada
