@@ -13,3 +13,7 @@
 Um cliente em um restaurante de fast-food é uma pessoa que entra no estabelecimento para comprar alimentos preparados rapidamente, geralmente para consumo imediato ou para viagem. Os clientes fazem seus pedidos no sistema de auto atendimento, pagam pelo seu pedido e recebem sua comida pronta para consumo.
 #### Categoria / Category
 Categorias representam as principais divisões de produtos oferecidos em um restaurante de fast-food, e cada uma delas contém uma variedade de opções para os clientes escolherem de acordo com suas preferências.
+#### Produto / Product
+Algo fabricado, criado ou disponibilizado para ser vendido ao cliente, no contexto de fast-food os produtos podem ser hambúrgueres, batatas fritas, refrigerantes e etc.
+#### Pedido / Order
+É a solicitação que um cliente faz aos funcionários para receber um ou mais itens do menu, como comida ou bebida. Isso inclui a escolha dos itens, a quantidade desejada e, às vezes, especificações adicionais, como ingredientes extras ou personalizações.
